@@ -1,0 +1,17 @@
+Analiza Vertex Cover pentru N=31, M=139
+----------------------------------------
+=== Backtracking (Exact) ===
+Timp executie: 0.340479 secunde
+Nr. noduri (Size): 22
+Noduri: 7 18 4 9 0 22 11 30 13 23 1 24 12 25 17 5 2 6 10 19 21 29 
+
+=== Greedy (Max Degree) ===
+Timp executie: 0.000007 secunde
+Nr. noduri (Size): 23
+Noduri: 13 7 19 0 11 2 3 6 9 18 12 25 4 17 21 23 1 10 22 5 15 16 28 
+
+=== Edge Matching (2-Approx) ===
+Timp executie: 0.000001 secunde
+Nr. noduri (Size): 28
+Noduri: 7 17 18 26 4 9 0 5 14 22 28 30 15 23 1 24 12 27 6 13 2 25 3 10 19 20 21 29 
+

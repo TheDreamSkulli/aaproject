@@ -1,0 +1,15 @@
+Analiza Vertex Cover pentru N=100, M=99
+----------------------------------------
+=== Backtracking ===
+Skipped (N prea mare)
+
+=== Greedy (Max Degree) ===
+Timp executie: 0.000002 secunde
+Nr. noduri (Size): 1
+Noduri: 0 
+
+=== Edge Matching (2-Approx) ===
+Timp executie: 0.000000 secunde
+Nr. noduri (Size): 2
+Noduri: 0 1 
+
